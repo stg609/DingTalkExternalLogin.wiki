@@ -1,5 +1,5 @@
 # Release notes
-## 2020-12-30 Release 2.0.0
+## 2020-12-30 [Release 2.0.0](https://github.com/stg609/DingTalkExternalLogin/wiki/v2)
 ### Highlights
 1. 允许开发者只提供 钉钉扫码登录 的 AppKey、Secret。不再要求必须提供 钉钉内部小程序的 AppKey、Secret。
 1. 返回更多钉钉中的用户信息
