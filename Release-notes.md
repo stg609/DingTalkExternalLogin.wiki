@@ -25,7 +25,7 @@
          }
     ```
 1. 提供 `DingTalkClaimTypes` 用于定义钉钉返回的用户信息（仅当 `IncludeUserInfo` 为 `true`）
-## 2020-12-21 Release v1.0.4
+## 2020-12-21 [Release v1.0.4](https://github.com/stg609/DingTalkExternalLogin/wiki/v1)
 提供开发者集成钉钉外部登录的扩展
 
 
